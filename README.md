@@ -1,49 +1,52 @@
 # Marketing Factory
 
-**Monte sua equipe de marketing com inteligência artificial, mesmo sem saber programar.**
+**Build your AI marketing team, even if you don't know how to code.**
 
-Versão 3.0.1 · Português brasileiro · Projeto independente
+Version 3.0.2 · English · Independent project
 
-A Marketing Factory é uma metodologia de discovery (conversa para entender o seu negócio) que orienta uma IA a conhecer sua realidade, recomendar uma estratégia e criar um prompt personalizado para implantar uma equipe de marketing no Muse, da Meta.
+Marketing Factory is a discovery methodology: a guided conversation that helps an AI understand your business, recommend a strategy, and create a personalized prompt to set up a marketing team in Muse.
 
-## Comece aqui — não precisa instalar nada
+## Start here — no installation required
 
-1. Abra o [PROMPT.txt](PROMPT.txt) e copie todo o conteúdo (o GitHub oferece a opção Raw para abrir o texto sem formatação).
-2. Cole em uma nova conversa no ChatGPT, Claude, Gemini ou outra IA capaz de interpretar instruções de texto.
-3. Responda a uma pergunta por vez. Se não souber, diga: **O que você recomenda?**
-4. Ao final, copie o prompt personalizado que a IA gerar para você.
-5. Abra o [Muse](https://muse.ai/) e cole esse novo prompt. Siga as orientações para criar ou reutilizar seu espaço e conectar o Instagram e Google Calendar, quando disponíveis.
+1. Open [PROMPT.txt](PROMPT.txt) and copy its entire contents. On GitHub, use **Raw** to view plain text.
+2. Paste it into a new conversation in ChatGPT, Claude, Gemini, or another AI assistant that can follow text instructions.
+3. Answer one question at a time. If you are unsure, say: **What do you recommend?**
+4. At the end, copy the personalized master prompt the assistant generates.
+5. Open [Muse](https://muse.ai/) and paste that new prompt. Follow the guidance to create or reuse your project space and connect Instagram and Google Calendar when available.
 
-[Leia o guia simplificado](COMO-USAR.txt).
+[Read the beginner guide](HOW-TO-USE.txt).
 
-## O que a metodologia inclui
+English is the default for discovery, generated prompts, examples, role instructions, and content. You can explicitly request another language for your conversation or audience. Location, currency, and time zone are established during discovery rather than assumed.
 
-- Discovery adaptativo para quem começa do zero, já tem contexto na IA ou possui uma equipe no Muse.
-- Estratégia, posicionamento, público e ofertas personalizados.
-- Onboarding guiado de Instagram e Google Calendar.
-- Equipe dimensionada para o negócio, com coordenação, pesquisa, conteúdo, criação e análise.
-- Monitoramento de referências e banco de ideias, sem copiar outros perfis.
-- Entrevista editorial semanal, calendário, roteiros e prompts de produção.
-- Carrosséis estáticos ou animados, vídeos e edição, conforme necessidades e ferramentas disponíveis.
-- Aprovações, versionamento e autonomia progressiva.
+## What the methodology includes
 
-## Para usuários de Agent Skills
+- Adaptive discovery for users starting from scratch, users with existing AI context, or users with a team already in Muse.
+- Personalized strategy, positioning, audience, and offers.
+- Guided Instagram and Google Calendar onboarding.
+- A team sized to the business, covering coordination, research, content, creative production, and analysis.
+- Reference research and an idea bank without copying other profiles.
+- Weekly editorial interviews, a calendar, scripts, and production prompts.
+- Static or animated carousels, videos, and editing based on needs and available tools.
+- Approvals, version control, and progressively delegated autonomy.
 
-O [SKILL.md](SKILL.md) contém a mesma metodologia com metadados de Agent Skills. Siga as instruções de importação de sua plataforma. Se ela não aceitar skills, utilize o PROMPT.txt.
+## For Agent Skills users
 
-## Segurança e limitações
+[SKILL.md](SKILL.md) contains the same methodology with Agent Skills metadata. Follow your platform's import instructions. If it does not support skills, use [PROMPT.txt](PROMPT.txt).
 
-A skill não é um aplicativo, não conecta contas por si só e não publica automaticamente. Integrações, espaços, tarefas recorrentes e renderização de materiais dependem do acesso e dos recursos da conta no Muse. O onboarding deve verificar capacidades reais e oferecer alternativas manuais quando necessário. Nunca compartilhe senhas, códigos de autenticação ou tokens. Revise os conteúdos antes de publicar.
+## Safety and limitations
 
-Esta versão foi revisada estruturalmente e não passou por testes de ponta a ponta em todos os modelos ou contas do Muse. Não há garantia de resultados comerciais. Este projeto é independente, sem afiliação ou endosso da Meta ou dos fornecedores de IA mencionados.
+This skill is not an application, does not connect accounts by itself, and does not publish automatically. Integrations, spaces, recurring tasks, and asset rendering depend on the features and access available in the user's Muse account. Onboarding must verify actual capabilities and offer manual alternatives when needed. Never share passwords, authentication codes, or tokens. Review content before publishing.
 
-## Arquivos
+This version has been structurally reviewed but has not been tested end to end across all models or Muse accounts. Commercial results are not guaranteed. This is an independent project with no affiliation with or endorsement by Meta or the AI providers mentioned.
 
-| Arquivo | Finalidade |
+## Files
+
+| File | Purpose |
 | --- | --- |
-| [PROMPT.txt](PROMPT.txt) | Copiar e colar em uma IA |
-| [SKILL.md](SKILL.md) | Formato para plataformas compatíveis com Agent Skills |
-| [COMO-USAR.txt](COMO-USAR.txt) | Manual para iniciantes |
-| [CHANGELOG.md](CHANGELOG.md) | Evolução pública da metodologia |
+| [PROMPT.txt](PROMPT.txt) | Copy and paste into an AI assistant |
+| [SKILL.md](SKILL.md) | Import into platforms supporting Agent Skills |
+| [HOW-TO-USE.txt](HOW-TO-USE.txt) | Beginner guide |
+| [COMO-USAR.txt](COMO-USAR.txt) | English guide retained at the original path for existing links |
+| [CHANGELOG.md](CHANGELOG.md) | Public methodology version history |
 
-Você pode usar a metodologia em seu próprio negócio. Para redistribuição, modificação e outros direitos, aguarde a definição de licença do projeto.
+You may use the methodology in your own business. Redistribution, modification, and other rights await the project's license decision.
