@@ -1,0 +1,11 @@
+MARKETING FACTORY — V3.0.1 | Como usar (para iniciantes)
+
+1. Abra o arquivo PROMPT.txt. Copie todo o texto e cole em uma nova conversa na IA que você usa. Não precisa instalar nada nem saber programar.
+2. Responda às perguntas, uma de cada vez. Se não souber, diga “o que você recomenda?”. Se a IA já conhecer seu negócio, confirme o que estiver atualizado. Se já tiver uma equipe no Muse, diga isso e compartilhe um resumo da estrutura, sem senhas.
+3. Ao finalizar, a IA entregará um prompt personalizado. Copie esse novo prompt, não o arquivo original, e cole no Muse (https://muse.ai/). Se já tiver uma equipe, use o espaço existente.
+4. Siga o onboarding que o Muse apresentar. Ele deve orientar a criação/reutilização do espaço, a conexão do Instagram e do Google Calendar, uma ação por vez. Faça login apenas nas telas oficiais; nunca envie senhas ou códigos em chats. Confirme qual perfil será conectado. Se não houver conector na sua conta, use a alternativa manual indicada.
+5. A equipe deverá apresentar um diagnóstico, organizar funções e preparar a primeira entrevista editorial. Você revisa os primeiros materiais antes de publicar. Se o Muse não tiver como produzir imagem ou vídeo, copie o prompt de produção de cada cartão para a ferramenta ou profissional de sua escolha e devolva o material para revisão.
+
+Comandos úteis no Muse: “Planejar minha semana”; “Mostrar conteúdos aguardando minha aprovação”; “Quero ajustar este carrossel”; “Mostre o estado das integrações”; “Copiar prompt de edição deste vídeo”; “Mostrar resultados reais e pendências”. São pedidos em linguagem natural, não botões garantidos.
+
+Para usuários de Agent Skills: use o SKILL.md em uma plataforma compatível, conforme as instruções dela. Caso não aceite skills, use o TXT. A skill não conecta contas por si só, não garante publicação ou renderização de vídeo e não exige pagar por ferramentas. Disponibilidade, autorizações e recursos dependem do Muse e da conta.
