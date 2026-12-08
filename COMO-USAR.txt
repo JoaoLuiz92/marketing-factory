@@ -1,11 +1,25 @@
-MARKETING FACTORY — V3.0.1 | Como usar (para iniciantes)
+MARKETING FACTORY — V3.0.2 | How to use (for beginners)
 
-1. Abra o arquivo PROMPT.txt. Copie todo o texto e cole em uma nova conversa na IA que você usa. Não precisa instalar nada nem saber programar.
-2. Responda às perguntas, uma de cada vez. Se não souber, diga “o que você recomenda?”. Se a IA já conhecer seu negócio, confirme o que estiver atualizado. Se já tiver uma equipe no Muse, diga isso e compartilhe um resumo da estrutura, sem senhas.
-3. Ao finalizar, a IA entregará um prompt personalizado. Copie esse novo prompt, não o arquivo original, e cole no Muse (https://muse.ai/). Se já tiver uma equipe, use o espaço existente.
-4. Siga o onboarding que o Muse apresentar. Ele deve orientar a criação/reutilização do espaço, a conexão do Instagram e do Google Calendar, uma ação por vez. Faça login apenas nas telas oficiais; nunca envie senhas ou códigos em chats. Confirme qual perfil será conectado. Se não houver conector na sua conta, use a alternativa manual indicada.
-5. A equipe deverá apresentar um diagnóstico, organizar funções e preparar a primeira entrevista editorial. Você revisa os primeiros materiais antes de publicar. Se o Muse não tiver como produzir imagem ou vídeo, copie o prompt de produção de cada cartão para a ferramenta ou profissional de sua escolha e devolva o material para revisão.
+1. Open PROMPT.txt. Copy all the text and paste it into a new conversation in your AI assistant. No installation or coding knowledge is required.
 
-Comandos úteis no Muse: “Planejar minha semana”; “Mostrar conteúdos aguardando minha aprovação”; “Quero ajustar este carrossel”; “Mostre o estado das integrações”; “Copiar prompt de edição deste vídeo”; “Mostrar resultados reais e pendências”. São pedidos em linguagem natural, não botões garantidos.
+2. First, choose your Marketing Factory language: English, Portuguese (Brazil), Spanish, or another language. The assistant waits for your choice before business discovery. Then answer the questions one at a time. If you are unsure, say "What do you recommend?" If the assistant already knows your business, confirm what is still current. If you already have a team in Muse, say so and share a summary of its structure without passwords.
 
-Para usuários de Agent Skills: use o SKILL.md em uma plataforma compatível, conforme as instruções dela. Caso não aceite skills, use o TXT. A skill não conecta contas por si só, não garante publicação ou renderização de vídeo e não exige pagar por ferramentas. Disponibilidade, autorizações e recursos dependem do Muse e da conta.
+3. At the end, the assistant will deliver a personalized prompt. Copy that new prompt, not the original file, and paste it into Muse (https://muse.ai/). If you already have a team, use the existing space.
+
+4. Follow the onboarding guidance in Muse. It should guide you through creating/reusing a space and connecting Instagram and Google Calendar, one action at a time. Sign in only on official screens; never send passwords or authentication codes in chats. Confirm which profile will be connected. If your account has no connector, use the suggested manual alternative.
+
+5. The team should present a diagnosis, organize roles, and prepare the first editorial interview. Review the first materials before publishing. If Muse cannot produce images or videos, copy each card's production prompt into your chosen tool or send it to your chosen professional, then return the assets for review.
+
+Useful requests in Muse:
+- "Plan my week."
+- "Show content awaiting my approval."
+- "I want to adjust this carousel."
+- "Show integration status."
+- "Copy this video's editing prompt."
+- "Show actual results and outstanding items."
+
+These are natural-language requests, not guaranteed buttons.
+
+The files are written in English, but your selected language applies to the conversation, generated prompts, role instructions, examples, and content. If your audience needs another content language, specify it during discovery.
+
+For Agent Skills users: use SKILL.md in a compatible platform according to that platform's instructions. Otherwise, use PROMPT.txt. The skill does not connect accounts by itself, guarantee publishing or video rendering, or require paid tools. Availability, permissions, and features depend on Muse and the account.
