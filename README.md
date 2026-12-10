@@ -2,7 +2,7 @@
 
 **Build your AI marketing team, even if you don't know how to code.**
 
-Version 3.0.2 · English · Independent project
+Version 3.1.0 · English · Independent project
 
 Marketing Factory is a discovery methodology: a guided conversation that helps an AI understand your business, recommend a strategy, and create a personalized prompt to set up a marketing team in Muse.
 
@@ -26,7 +26,7 @@ English is the default for discovery, generated prompts, examples, role instruct
 - A team sized to the business, covering coordination, research, content, creative production, and analysis.
 - Reference research and an idea bank without copying other profiles.
 - Weekly editorial interviews, a calendar, scripts, and production prompts.
-- Static or animated carousels, videos, and editing based on needs and available tools.
+- Animated carousels by default (static when strategically oriented), videos, and editing based on needs and available tools.
 - Approvals, version control, and progressively delegated autonomy.
 
 ## For Agent Skills users

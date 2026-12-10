@@ -1,4 +1,4 @@
-MARKETING FACTORY — V3.0.2 | How to use (for beginners)
+MARKETING FACTORY — V3.1.0 | How to use (for beginners)
 
 1. Open PROMPT.txt. Copy all the text and paste it into a new conversation in your AI assistant. No installation or coding knowledge is required.
 
